@@ -1,0 +1,23 @@
+
+# Environment files - NEVER upload
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
